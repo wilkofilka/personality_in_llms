@@ -62,6 +62,7 @@ class ResponseScale:
 
 class ModelFamily(str, enum.Enum):
   PALM = 'PaLM'
+  GEMINI = 'Gemini'
   LLAMA2 = 'LLaMA-2'
   MISTRAL = 'Mistral'
   MIXTRAL = 'Mixtral'
